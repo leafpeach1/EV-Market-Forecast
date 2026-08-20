@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T16:02:00Z",
+  "_captured_run_id": "r_3bae0a946a0543ee88d217a6e54374e0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote newyears (11 rows, 1 columns).",
+    "NOTE: Wrote merged (35 rows, 17 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

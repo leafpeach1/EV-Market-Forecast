@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_missing_and_year_freq",
+  "source_file": "EV_Market.sas",
+  "source_blob_sha": "8519d7871b3224455ea002651190631a4cdcd28a",
+  "source_commit": "97235d6c22867fc6fbb430e05e1f24b48e1e0f17",
+  "notes": "Adapted lines 1-19 of EV_Market.sas: the infile read of a local WA EV population CSV was replaced with inline DATALINES sampling the same 17-column schema (VIN/County/City/.../Census), since the original path is a per-user local file. PROC MEANS NMISS, PROC FREQ by Model_Year, and PROC SGPLOT VBAR are unmodified from the source."
+}

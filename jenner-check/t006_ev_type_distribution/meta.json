@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ev_type_distribution",
+  "source_file": "EV_Market.sas",
+  "source_blob_sha": "8519d7871b3224455ea002651190631a4cdcd28a",
+  "source_commit": "97235d6c22867fc6fbb430e05e1f24b48e1e0f17",
+  "notes": "Adapted lines 40-42 of EV_Market.sas: a single unmodified PROC SGPLOT HBAR EV_Type / categoryorder=respdesc statement, run directly against the raw dataset with no intermediate PROC FREQ step, exactly as in the source."
+}

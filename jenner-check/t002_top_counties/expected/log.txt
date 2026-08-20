@@ -1,0 +1,37 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA project
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote project (24 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=project
+
+NOTE: Read 24 rows from project.
+NOTE: Wrote project (24 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA county
+
+
+NOTE: Read 24 rows from project.
+NOTE: Wrote county (24 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset Top_Counties has 8 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA Top_Counties1
+
+
+NOTE: Read 8 rows from Top_COunties.
+NOTE: Wrote Top_Counties1 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=Top_Counties1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

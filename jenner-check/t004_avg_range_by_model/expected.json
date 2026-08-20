@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T15:48:00Z",
+  "_captured_run_id": "r_277af96d4dbc41cd9f853e390ae72a13",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset average_range_by_model has 33 observations and 5 variables.",
+    "NOTE: Wrote top_range_models (10 rows, 5 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

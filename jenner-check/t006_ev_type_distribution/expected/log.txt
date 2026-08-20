@@ -1,0 +1,14 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA project
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote project (24 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=project
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+

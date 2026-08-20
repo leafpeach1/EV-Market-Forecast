@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T15:35:00Z",
+  "_captured_run_id": "r_4acdc1c49a2b41c1b2f8daca6fbd3f4f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 24 rows from DATALINES.",
+    "NOTE: Wrote project (24 rows, 17 columns).",
+    "NOTE: Output dataset ev_adoption_by_year has 11 observations and 3 variables.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

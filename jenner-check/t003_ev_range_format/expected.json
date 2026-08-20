@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T15:45:00Z",
+  "_captured_run_id": "r_94c5e52208d2424ab72d0dfad4d90d15",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT ev_range defined (4 ranges).",
+    "NOTE: Output dataset ev_ranges has 3 observations and 3 variables.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

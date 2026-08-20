@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_year_merge",
+  "source_file": "EV_Market.sas",
+  "source_blob_sha": "8519d7871b3224455ea002651190631a4cdcd28a",
+  "source_commit": "97235d6c22867fc6fbb430e05e1f24b48e1e0f17",
+  "notes": "Adapted lines 150-177 of EV_Market.sas: the DO-loop year generator (2025-2035), the two-way PROC SORT, the MERGE ... BY Model_Year step, and the PROC SGPLOT VBOX are unmodified from the source. Historical window widened to >=2012 for consistency with t005 and to give the merge more overlapping BY-group activity."
+}
