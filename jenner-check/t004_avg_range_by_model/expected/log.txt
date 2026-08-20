@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA project
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote project (24 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset average_range_by_model has 33 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=average_range_by_model
+
+NOTE: Read 33 rows from average_range_by_model.
+NOTE: Wrote average_range_by_model (33 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA top_range_models
+
+
+NOTE: Read 10 rows from average_range_by_model.
+NOTE: Wrote top_range_models (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=top_range_models
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

@@ -1,0 +1,29 @@
+                                                  The MEANS Procedure
+
+ Variable        N Miss
+ ----------------------
+ Postal_Code          0
+ Model_year           0
+ EV_Range             0
+ Base_MSRP            0
+ Leg_Dist             0
+ DOL_VehicleID        0
+ Census               0
+ ----------------------
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+Model_year    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+2012                  1      4.17            1         4.17
+2015                  1      4.17            2         8.33
+2016                  1      4.17            3        12.50
+2017                  2      8.33            5        20.83
+2018                  2      8.33            7        29.17
+2019                  4     16.67           11        45.83
+2020                  4     16.67           15        62.50
+2021                  4     16.67           19        79.17
+2022                  3     12.50           22        91.67
+2023                  1      4.17           23        95.83
+2024                  1      4.17           24       100.00

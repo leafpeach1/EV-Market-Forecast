@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T15:40:00Z",
+  "_captured_run_id": "r_50e01c50216a4a679093dd87f5ad4682",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 24 rows from DATALINES.",
+    "NOTE: Output dataset Top_Counties has 8 observations and 3 variables.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

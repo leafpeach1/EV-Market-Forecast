@@ -1,0 +1,66 @@
+
+  Obs         VIN     County        City  CAFV_Eligibility  Veh_Loc     E_Utility  State  Postal_Code  Model_year       Make     Model  EV_Type  EV_Range  Base_MSRP  Leg_Dist  DOL_VehicleID       Census
+    1  JN1AZ0CP7B  King       Redmond     Eligible          loc4     PSE           WA           98052        2012  NISSAN     LEAF      BEV            73          0        45      123456784  53033000300
+    2  1N4AZ0CP0F  Snohomish  Everett     Eligible          loc3     PSE           WA           98201        2015  NISSAN     LEAF      BEV            84          0        38      123456783  53061000100
+    3  1N4BZ0CP5G  King       Shoreline   Eligible          loc18    SCL           WA           98133        2016  NISSAN     LEAF      BEV            84          0        32      123456798  53033001100
+    4  5YJSA1E20H  King       Bellevue    Eligible          loc2     PSE           WA           98004        2017  TESLA      MODEL_S   BEV           210          0        41      123456782  53033000200
+    5  1G1FW6S06H  Pierce     Tacoma      Eligible          loc5     TACOMA_POWER  WA           98402        2017  CHEVROLET  BOLT_EV   BEV           238          0        27      123456785  53053000100
+    6  5YJ3E1EA1J  King       Seattle     Eligible          loc1     PSE           WA           98101        2018  TESLA      MODEL_3   BEV           220          0        43      123456781  53033000100
+    7  5YJXCAE20J  Thurston   Olympia     Eligible          loc8     PSE           WA           98501        2018  TESLA      MODEL_X   BEV           238          0        22      123456788  53067000100
+    8  1FADP5AU0F  King       Seattle     Eligible          loc7     PSE           WA           98109        2019  FORD       FUSION    PHEV           26          0        36      123456787  53033000500
+    9  5YJ3E1EB2K  Kitsap     Bremerton   Eligible          loc10    PSE           WA           98310        2019  TESLA      MODEL_3   BEV           220          0        26      123456790  53035000100
+   10  WBY8P2C05K  King       Bothell     Eligible          loc13    PSE           WA           98011        2019  BMW        I3        BEV           153          0         1      123456793  53033000800
+   11  5YJ3E1EA7K  King       Seattle     Eligible          loc16    PSE           WA           98118        2019  TESLA      MODEL_3   BEV           220          0        37      123456796  53033001000
+   12  5YJ3E1EB6K  Whatcom    Bellingham  Eligible          loc19    PSE           WA           98225        2020  TESLA      MODEL_3   BEV           322          0        42      123456799  53073000100
+   13  1G1FW6S08J  King       Issaquah    Eligible          loc20    PSE           WA           98027        2020  CHEVROLET  BOLT_EV   BEV           259          0         5      123456800  53033001200
+   14  5YJSA1E2XL  King       Seattle     Eligible          loc21    PSE           WA           98105        2020  TESLA      MODEL_S   BEV           373          0        43      123456801  53033001300
+   15  1N4AZ1CP4L  King       Tukwila     Eligible          loc22    PSE           WA           98168        2020  NISSAN     LEAF      BEV           149          0        11      123456802  53033001400
+   16  1G1FY6S06M  King       Kirkland    Eligible          loc6     PSE           WA           98033        2021  CHEVROLET  BOLT_EV   BEV           259      36620        48      123456786  53033000400
+   17  5YJYGDEE1M  King       Renton      Eligible          loc12    PSE           WA           98055        2021  TESLA      MODEL_Y   BEV           326          0        11      123456792  53033000700
+   18  2C4RC1N71M  Snohomish  Lynnwood    Eligible          loc17    SnoPUD        WA           98036        2021  CHRYSLER   PACIFICA  PHEV           32          0        32      123456797  53061000200
+   19  1G1FZ6S02M  Pierce     Puyallup    Eligible          loc23    PSE           WA           98371        2021  CHEVROLET  BOLT_EV   BEV           259          0        25      123456803  53053000200
+   20  1C4RJYB61N  King       Seattle     NotEligible       loc9     SCL           WA           98115        2022  JEEP       WRANGLER  PHEV           25      53445        46      123456789  53033000600
+   21  KM8K33AGXN  Spokane    Spokane     Eligible          loc11    AVISTA        WA           99201        2022  HYUNDAI    KONA      BEV           258          0         6      123456791  53063000100
+   22  1FMCU0EZXN  Clark      Vancouver   Eligible          loc15    CPU           WA           98661        2022  FORD       MACH-E    BEV           270          0        17      123456795  53011000100
+   23  1FMCU0EZ5N  King       Auburn      Eligible          loc24    PSE           WA           98001        2023  FORD       MACH-E    BEV           270          0        30      123456804  53033001500
+   24  1N4BZ1CP2R  King       FederalWay  Eligible          loc14    PSE           WA           98003        2024  NISSAN     LEAF      BEV           212          0        30      123456794  53033000900
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+Model_year    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+2019                  4     16.67            4        16.67
+2020                  4     16.67            8        33.33
+2021                  4     16.67           12        50.00
+2022                  3     12.50           15        62.50
+2017                  2      8.33           17        70.83
+2018                  2      8.33           19        79.17
+2012                  1      4.17           20        83.33
+2015                  1      4.17           21        87.50
+2016                  1      4.17           22        91.67
+2023                  1      4.17           23        95.83
+2024                  1      4.17           24       100.00
+The FORECAST Procedure
+
+Variables Forecasted: Frequency
+Number of Observations: 11
+Forecast Periods: 12
+
+
+
+
+  Obs  Model_Year    _TYPE_  Frequency
+    1        2389  FORECAST   1.003264
+    2        2754  FORECAST   1.003264
+    3        3120  FORECAST   1.003264
+    4        3485  FORECAST   1.003264
+    5        3850  FORECAST   1.003264
+    6        4215  FORECAST   1.003264
+    7        4581  FORECAST   1.003264
+    8        4946  FORECAST   1.003264
+    9        5311  FORECAST   1.003264
+   10        5676  FORECAST   1.003264
+   11        6042  FORECAST   1.003264
+   12        6407  FORECAST   1.003264
+

@@ -1,0 +1,13 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+County       Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+King                15     62.50           15        62.50
+Pierce               2      8.33           17        70.83
+Snohomish            2      8.33           19        79.17
+Clark                1      4.17           20        83.33
+Kitsap               1      4.17           21        87.50
+Spokane              1      4.17           22        91.67
+Thurston             1      4.17           23        95.83
+Whatcom              1      4.17           24       100.00
